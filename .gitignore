@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node (visual-page skill 等可能用)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# 输出物（每次分析一个 session，不要提交到 git）
+# 实际跑出来的报告放 examples/ 作为永久样例
+output/
+
+# 隐私 / 本地
+.env
+.env.local
+*.local
+
+# 构建产物
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,21 @@
+{
+  "session_id": "示例-session-001",
+  "industry": "示例行业",
+  "industry_slug": "example-industry-2026q2",
+  "time_window": "2024-2026",
+  "scope": "中国",
+  "language": "zh-CN",
+  "audience": "internal",
+  "created_at": "2026-06-07T00:00:00-04:00",
+  "updated_at": "2026-06-07T00:00:00-04:00",
+  "status": {
+    "top-enterprise": "pending",
+    "ecosystem": "pending",
+    "solutions": "pending",
+    "opportunity": "pending",
+    "report": "pending",
+    "html": "pending"
+  },
+  "data_sources": [],
+  "notes": "示例 session 模板 — 实际使用时复制并修改 industry / industry_slug / time_window / scope / audience 字段"
+}

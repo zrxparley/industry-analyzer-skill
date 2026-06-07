@@ -1,0 +1,31 @@
+{
+  "session_id": "med-2026q2-001",
+  "industry": "医疗",
+  "industry_slug": "healthcare-2026q2",
+  "time_window": "2024-2026",
+  "scope": "中国",
+  "language": "zh-CN",
+  "audience": "internal",
+  "created_at": "2026-06-07T12:30:00-04:00",
+  "updated_at": "2026-06-07T12:30:00-04:00",
+  "status": {
+    "top-enterprise": "done",
+    "ecosystem": "pending",
+    "solutions": "pending",
+    "opportunity": "pending",
+    "report": "pending",
+    "html": "pending"
+  },
+  "updated_at": "2026-06-07T12:35:00-04:00",
+  "data_sources": [
+    {
+      "dim": "top-enterprise",
+      "queries": [
+        "中国 医疗 行业 头部企业 营收 2024 2025",
+        "国药控股 上海医药 九州通 营收 2024 年报"
+      ],
+      "results_summary": "找到完整 Top 10（按市值）+ 4 大药商（按营收），数据来源：今日头条/赛柏蓝/财富 500/公司年报"
+    }
+  ],
+  "notes": "首跑 demo session — 医疗行业"
+}
